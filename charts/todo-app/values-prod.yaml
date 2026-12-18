@@ -1,6 +1,6 @@
 environment: prod
 image:
   repository: asia-northeast3-docker.pkg.dev/cloudfinal20233113/jiminjeon-repo/todo-gemini-agent-final
-  tag: "f5ff49c52c1801fa4d3dc18f59941ce33100901c@sha256:924087c03c8247f7bf2dc57a89dedc6774e2030df78fac0fd66f8b4dcae5d9cb"
+  tag: "b22b764ab18bd7ef9b57602affe0d3a2b5ce0e30@sha256:38b13908c9be79b519fbc1b2144f8ebc0854ff3f129c372c82c363429f8c7f66"
 service:
   type: LoadBalancer
