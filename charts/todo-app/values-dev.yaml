@@ -1,6 +1,6 @@
 environment: dev
 image:
   repository: asia-northeast3-docker.pkg.dev/cloudfinal20233113/jiminjeon-repo/todo-gemini-agent-final
-  tag: "final-20233113@sha256:08e660babdc3b2abb8b31871a7cb365d2e16db56f153632d036b31048af9f325"
+  tag: "f5ff49c52c1801fa4d3dc18f59941ce33100901c@sha256:924087c03c8247f7bf2dc57a89dedc6774e2030df78fac0fd66f8b4dcae5d9cb"
 service:
   type: ClusterIP
